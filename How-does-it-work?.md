@@ -6,7 +6,7 @@ Physically, the GPSD server is a daemon that runs on a GPS device connected to a
 In the case of a smartphone, the IP network can be created by connection sharing (mostly using WiFi or USB) and the GPSD daemon will probably be an application such as [Share GPS](https://play.google.com/store/apps/details?id=com.jillybunch.shareGPS) on Android.
 
 ## Once connected
-As connection to a GPSD server is not something very common, this application relays the GPS data in order to make available to easily usable formats.
+As connection to a GPSD server is not something very common, this application relays the GPS data in order to make it available to easily usable formats.
 
 The *GPSD to JavaScript relay* transforms GPSD information into JavaScript code and JSON code. It pushes these codes into a file or into the built-in HTTP server.
 
