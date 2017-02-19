@@ -27,7 +27,7 @@ The GPSD client receives the answer on its bound port. It can treat the answer.
 #### Symmetric UDP
 Well, this is not so usual but it is possible. What I call *Symmetric UDP* is UDP where the server replies with a destination port that is the same as its local port. For instance, [Share GPS](https://play.google.com/store/apps/details?id=com.jillybunch.shareGPS) uses symmetric UDP.
 
-Let's see what happens with a symmetric UDP, in the same configuration:
+Let's see what happens with a symmetric UDP server, in the same configuration:
 - Request: source port `53964` & destination port `2947`
 - Reply: source port `2947` & destination port `2947`
 
@@ -35,6 +35,6 @@ The GPSD client does not receive the answer. The operating system finds no progr
 
 The GPSD server ignores the source port of the request. We need to force the source port on the client instead of using a random number. That is what I call symmetric UDP.
 
-Let's see how it works with symmetric UDP:
+Let's see how it works now with a symmetric UDP client:
 - Request: source port `2947` & destination port `2947`
 - Reply: source port `2947` & destination port `2947`
