@@ -1,7 +1,7 @@
 As explained in the [How does it work?](./How-does-it-work%3F) section of this wiki, the GPSD server is an application or a daemon running on a GPS device.
 
 ## Protocols
-GPSD servers usually provide TCP or UDP connectivity, depending on its design.
+GPSD servers usually provide TCP or UDP connectivity, depending on their design.
 
 The Android application [Share GPS](https://play.google.com/store/apps/details?id=com.jillybunch.shareGPS) provides a GPSD server available in TCP or UDP.
 
