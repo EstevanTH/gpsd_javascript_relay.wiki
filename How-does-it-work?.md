@@ -1,4 +1,3 @@
-# Short explanation
 ## Connection to GPS device
 The program connects to a GPSD server: it is a GPSD client.
 
