@@ -13,9 +13,9 @@ No virtual hosts are used. The specified host name in your browser does not matt
 #### The IP address
 It is the address you want to bind the HTTP server to.
 
-You can enter the IP address of an interface or self-explanatory special values `local`, `local6`, `any`.
+You can enter the IP address of an interface or special values `local` (IPv4 loopback `127.0.0.1`), `local6` (IPv6 loopback `::1`) and `any` (all interfaces in IPv4 and IPv6).
 
-Leaving this field empty is equivalent to `any`, which means that the HTTP server is bound to all interfaces in IPv4 and IPv6.
+Leaving this field empty is equivalent to `any`.
 
 #### The Port
 That is the port number. If you have a conflict, you can change it.
