@@ -1,4 +1,4 @@
-As explained in the (How does it work?)[https://github.com/EstevanTH/gpsd_javascript_relay/wiki/How-does-it-work%3F] section of this wiki, the GPSD server is an application or a daemon running on a GPS device.
+As explained in the [How does it work?](./How-does-it-work%3F) section of this wiki, the GPSD server is an application or a daemon running on a GPS device.
 
 ## Protocols
 GPSD servers usually provide TCP or UDP connectivity, depending on its design.
